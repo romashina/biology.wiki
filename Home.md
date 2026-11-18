@@ -1,1 +1,1 @@
-Welcome to the biology wiki!
+[[6.1 Растение - живой организм]]
